@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1764371154335,
+    "name": "John",
+    "email": "john@test.com",
+    "password": "$2b$10$kE8Pz9Yn0PJzfUOjqD061uPoEgSm7nCHCjvnMZlr/Na3QWhJpH8GC",
+    "role": "client",
+    "createdAt": "2025-11-28T23:05:54.335Z"
+  },
+  {
+    "id": 1764802609255,
+    "name": "Client Test",
+    "email": "client@test.com",
+    "password": "$2b$10$zjEYvbUP2Xi/UNOuP55PNO6C46IMSBTV5ljpst9Jzxivf4P8L2rO2",
+    "role": "client"
+  },
+  {
+    "id": 1764805192451,
+    "name": "Test",
+    "email": "client1@mobaloc.com",
+    "password": "$2b$10$txKPplHEeXSsK3Tl6FVYL.0snfwJOSIN1HOQGUiKgeNGYbWTnLqNK",
+    "role": "client"
+  }
+]
