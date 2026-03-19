@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "2e1b8d75-a2c5-46ce-a016-5bc983a2178d"
+      }
+    },
+    "android": {
+      "package": "com.mobaloc.backend"
+    }
+  }
+}

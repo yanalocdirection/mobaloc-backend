@@ -2,6 +2,13 @@ import express from "express";
 
 const router = express.Router();
 
+router.get("/login-test", (req, res) => {
+  res.json({
+    success: true,
+    message: "Route login OK",
+  });
+});
+
 router.post("/login", (req, res) => {
   const { email, password } = req.body;
 
@@ -14,6 +21,7 @@ router.post("/login", (req, res) => {
       user: {
         name: "Admin Mobaloc",
         email,
+        role: "client",
       },
     });
   }

@@ -22,6 +22,13 @@ app.get("/", (req, res) => {
   res.send("API Mobaloc OK 🚀");
 });
 
+app.get("/api/test", (req, res) => {
+  res.json({
+    success: true,
+    message: "API test OK",
+  });
+});
+
 app.use("/api/booqable", booqableRoutes);
 app.use("/api", authRoutes);
 app.use("/api/reservations", reservationsRoutes);
